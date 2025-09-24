@@ -1,0 +1,862 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout Best Food Places To Eat In Vellore</title>
+    <link rel="icon" href="image/zomato logo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            margin: 0 80px;
+            background-color: #fff;
+        }
+
+        /* ---------------- NAVBAR ---------------- */
+        nav {
+            display: flex;
+            width: 100%;
+            background-color: white;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+        }
+
+        nav img {
+            width: 100px;
+            height: 60px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            margin: 0;
+        }
+
+        nav ul li {
+            margin: 0 5px;
+            padding: 10px;
+            position: relative;
+            transition: 0.3s;
+        }
+
+        nav ul li a {
+            color: #a6a6a6;
+            text-decoration: none;
+            text-transform: capitalize;
+            padding: 5px 10px;
+        }
+
+        nav ul li:hover {
+            border: 1px solid rgb(238, 130, 130);
+            border-radius: 6px;
+            background-color: white;
+            color: black;
+        }
+
+        /* ---------------- SEARCH ---------------- */
+        .search-container {
+            display: flex;
+            align-items: center;
+            height: 35px;
+        }
+
+        .search-container input {
+            border: 1px solid rgb(162, 155, 155);
+            padding: 10px;
+            font-size: 18px;
+            width: 100%;
+            max-width: 600px;
+            border-radius: 6px;
+        }
+
+        .search-container span {
+            color: rgb(132, 129, 129);
+            font-size: 20px;
+            padding: 8px;
+        }
+
+        /* ---------------- FEATURE ICONS ---------------- */
+        .bucky div {
+            display: flex;
+            align-items: center;
+            margin-right: 20px;
+        }
+
+        .bucky div img {
+            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            background-color: white;
+        }
+
+        .bucky div h5 {
+            padding: 15px 5px;
+            font-weight: 300;
+            letter-spacing: 0.5px;
+            font-size: large;
+        }
+
+        .bucky .hello h5 {
+            color: #ff7e8b;
+        }
+
+        .bucky .hellothere h5,
+        .bucky .hello-world h5 {
+            color: black;
+        }
+
+        /* ---------------- FILTER BUTTONS ---------------- */
+        .symbol button,
+        .symbol select {
+            padding: 8px;
+            margin: 6px;
+            background-color: #fff;
+            border: 1px solid rgb(185, 179, 179);
+            border-radius: 8px;
+            color: rgb(185, 179, 179);
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .symbol button:hover,
+        .symbol select:hover {
+            background-color: #f8f8f8;
+        }
+
+        /* ---------------- SECTIONS ---------------- */
+        .middle,
+        .brands,
+        .vellore {
+            padding-bottom: 30px;
+        }
+
+        .middle h1,
+        .brands h1,
+        .vellore h1 {
+            padding: 20px 0;
+            font-weight: 300;
+            letter-spacing: 1px;
+        }
+
+        /* ---------------- IMAGE GROUPS ---------------- */
+        .images,
+        .images1,
+        .images2 {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+
+        .images img,
+        .images1 img {
+            border-radius: 50%;
+            width: 150px;
+            height: 150px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2),
+                        0 6px 20px rgba(0, 0, 0, 0.19);
+        }
+
+        .images2 img {
+            width: 150px;
+            height: 100px;
+        }
+
+        .images h4,
+        .images1 h4 {
+            font-weight: 300;
+            font-size: large;
+            letter-spacing: 0.5px;
+            color: #363636;
+        }
+
+        /* ---------------- RESTAURANTS ---------------- */
+        .restaurants {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .restaurants img {
+            width: 328px;
+            height: 248px;
+            border-radius: 12px;
+            cursor: pointer;
+        }
+
+        .subash,
+        .subashm,
+        .suba {
+            display: flex;
+            margin: 0 20px;
+        }
+
+        .subash p,
+        .subashm p,
+        .suba p {
+            font-weight: 300;
+            font-size: large;
+            color: black;
+        }
+
+        .subash1,
+        .subashm1,
+        .suba1 {
+            color: rgb(105, 105, 105);
+            padding-top: 10px;
+            display: flex;
+            margin: 0 20px;
+        }
+
+        .new {
+            display: flex;
+        }
+
+        .new img {
+            width: 48px;
+            height: 18px;
+            border-radius: 0;
+        }
+
+        /* ---------------- FOOTER ---------------- */
+        .images2 h1 {
+            font-style: italic;
+            font-weight: 800;
+            padding: 10px;
+        }
+
+        .images2 button {
+            font-weight: 500;
+            font-size: 15px;
+            width: 93.77px;
+            height: 30px;
+            margin-top: 30px;
+            border: 1px solid rgb(189, 187, 187);
+            border-radius: 6px;
+            outline: none;
+        }
+
+        .footer {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .footer h4 {
+            letter-spacing: 2px;
+            font-weight: 600;
+            font-size: 15px;
+            padding: 10px 0;
+            color: black;
+        }
+
+        .footer li {
+            font-size: 15px;
+            letter-spacing: 0.5px;
+            color: #363636;
+            padding: 4px;
+            text-transform: capitalize;
+            list-style: none;
+            cursor: pointer;
+        }
+
+        .socialmedia span {
+            background-color: black;
+            color: white;
+            padding: 10px;
+            border-radius: 50%;
+        }
+
+        .footer .mean {
+            margin-left: 80px;
+        }
+
+        .end {
+            background-color: #f8f8f8;
+            padding: 10px;
+        }
+
+        .end p {
+            margin-left: 400px;
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid #ccc;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav">
+                <img src="/image/zomato main.webp" alt="Zomato Logo">
+            </div>
+            <div class="search-container">
+                <span class="fa-solid fa-magnifying-glass"></span>
+                <input type="search" placeholder="Search for the restaurant or the dish">
+            </div>
+            <ul>
+                <li><a href="#">Login</a></li>
+                <li><a href="#">Sign in</a></li>
+            </ul>
+        </nav>
+ Feature icons
+        <div class="bucky">
+            <div class="hello">
+                <img src="image/zomato bike.webp" alt="Delivery">
+                <h5>Delivery</h5>
+            </div>
+            <div class="hellothere">
+                <img src="image/food.webp" alt="Dining Out">
+                <h5>Dining Out</h5>
+            </div>
+            <div class="hello-world">
+                <img src="image/night.webp" alt="Nightlife">
+                <h5>Nightlife</h5>
+            </div>
+        </div>
+    </header>
+
+
+    <div class="symbol">
+        <button>&#8633;&nbsp;Filters</button>
+        <button>Rating: 4.2+</button>
+        <button>Pure Veg</button>
+        <select name="" id="cuisin">
+            <option value="">Cuisines</option>
+            <option value="">Tea</option>
+            <option value="">Coffee</option>
+            <option value="">Curry</option>
+            <option value="">India</option>
+        </select>
+    </div>
+
+    <div class="middle">
+        <h1>Inspiration For Your First Order</h1>
+        <div class="images">
+            <div><img src="/image/dosa.webp" alt=""><h4>Dosa</h4></div>
+            <div><img src="/image/pongal.webp" alt=""><h4>Pongal</h4></div>
+            <div><img src="/image/chappathi.webp" alt=""><h4>Thali</h4></div>
+            <div><img src="/image/parata.webp" alt=""><h4>Paratha</h4></div>
+            <div><img src="/image/noodles.webp" alt=""><h4>Noodles</h4></div>
+            <div><img src="/image/cake.webp" alt=""><h4>Cake</h4></div>
+        </div>
+    </div>
+
+    <div class="brands">
+        <h1>Top brands for you</h1>
+        <div class="images1">
+            <div class="mc">
+                <img src="/image/Mc.webp" alt="">
+                <h4>McDelivery</h4>
+                <h5>17 min</h5>
+            </div>
+            <div class="domino">
+                <img src="/image/1a985408ca7ad8fd097f2c47db9c5cb6_1611252640.webp" alt="">
+                <h4>Domino</h4>
+                <h5>29 min</h5>
+            </div>
+            <div><img src="/image/kfc.webp" alt=""><h4>KFC</h4><h5>23 min</h5></div>
+            <div><img src="/image/chai king.webp" alt=""><h4>Chai King</h4><h5>25 min</h5></div>
+            <div><img src="/image/A2B.webp" alt=""><h4>A2B</h4><h5>17 min</h5></div>
+            <div><img src="/image/star biriyani.webp" alt=""><h4>Star Biriyani</h4><h5>17 min</h5></div>
+        </div>
+    </div>
+
+ 
+
+</body>
+</html> 
+ -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Data Manager</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+        }
+        .table-container {
+            max-height: 70vh; /* Adjust as needed */
+            overflow-y: auto;
+            border-radius: 0.5rem;
+        }
+        th, td {
+            padding: 0.75rem 1rem;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        th {
+            cursor: pointer;
+            position: sticky;
+            top: 0;
+            background-color: #f9fafb;
+            z-index: 10;
+        }
+        td[contenteditable="true"]:focus {
+            outline: 2px solid #3b82f6;
+            background-color: #e0f2fe;
+            border-radius: 0.25rem;
+        }
+        .highlight-modified {
+            background-color: #fef3c7 !important;
+        }
+        .highlight-modified:hover {
+            background-color: #fef9e7 !important;
+        }
+        .highlight-modified-cell {
+            background-color: #fcd34d !important;
+        }
+        .highlight-modified-cell:hover {
+            background-color: #fde891 !important;
+        }
+        .message-box {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 100;
+        }
+        @media (max-width: 640px) {
+            .controls {
+                flex-direction: column;
+                gap: 1rem;
+            }
+        }
+    </style>
+</head>
+<body class="p-4 sm:p-8">
+    <div id="app" class="max-w-7xl mx-auto bg-white shadow-xl rounded-2xl p-4 sm:p-8">
+        <h1 class="text-3xl sm:text-4xl font-extrabold text-gray-900 mb-6 text-center">Book Data Manager</h1>
+
+        <!-- File Upload and Controls -->
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-4 mb-6 controls">
+            <label for="csv-upload" class="flex-grow w-full sm:w-auto">
+                <input type="file" id="csv-upload" accept=".csv" class="hidden">
+                <div class="flex items-center justify-center bg-indigo-500 hover:bg-indigo-600 text-white font-bold py-2 px-6 rounded-lg shadow-md transition duration-300 ease-in-out cursor-pointer">
+                    <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"></path></svg>
+                    <span>Upload CSV</span>
+                </div>
+            </label>
+            <div class="relative w-full sm:w-1/3">
+                <div class="absolute inset-y-0 left-0 flex items-center pl-3 pointer-events-none">
+                    <svg class="w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                </div>
+                <input type="text" id="search-input" placeholder="Filter records..." class="w-full pl-10 pr-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent">
+            </div>
+            <button id="download-csv" class="w-full sm:w-auto bg-green-500 hover:bg-green-600 text-white font-bold py-2 px-6 rounded-lg shadow-md transition duration-300 ease-in-out">
+                <svg class="w-5 h-5 mr-2 inline-block" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0L8 12m4 4V4"></path></svg>
+                Download CSV
+            </button>
+            <button id="reset-edits" class="w-full sm:w-auto bg-red-500 hover:bg-red-600 text-white font-bold py-2 px-6 rounded-lg shadow-md transition duration-300 ease-in-out">
+                <svg class="w-5 h-5 mr-2 inline-block" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5z"></path></svg>
+                Reset Edits
+            </button>
+        </div>
+
+        <!-- Table Display -->
+        <div class="bg-gray-50 rounded-lg shadow-inner overflow-hidden border border-gray-200">
+            <div id="loading-spinner" class="hidden flex justify-center items-center py-12">
+                <div class="animate-spin rounded-full h-16 w-16 border-b-4 border-indigo-500"></div>
+            </div>
+            <div id="data-view" class="table-container hidden">
+                <table class="w-full text-sm text-left text-gray-500">
+                    <thead class="text-xs text-gray-700 uppercase bg-gray-50 sticky top-0">
+                        <tr></tr>
+                    </thead>
+                    <tbody id="table-body">
+                        <!-- Data will be rendered here -->
+                    </tbody>
+                </table>
+            </div>
+            <div id="initial-message" class="p-8 text-center text-gray-500">
+                <p>Please upload a CSV file or click the button below to generate a sample dataset.</p>
+                <button id="generate-data" class="mt-4 bg-indigo-500 hover:bg-indigo-600 text-white font-bold py-2 px-6 rounded-lg shadow-md transition duration-300 ease-in-out">
+                    Generate Sample Data
+                </button>
+            </div>
+            
+        </div>
+
+        <!-- Pagination & Status -->
+        <div id="status-bar" class="hidden flex flex-col sm:flex-row items-center justify-between mt-4 px-2">
+            <span id="row-count" class="text-sm text-gray-600 mb-2 sm:mb-0"></span>
+            <div class="flex items-center gap-2">
+                <span class="text-sm text-gray-600">Page <span id="current-page-display">1</span> of <span id="total-pages-display">1</span></span>
+                <button id="prev-page" class="p-2 rounded-full bg-gray-200 hover:bg-gray-300 transition duration-200">
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M12.707 5.293a1 1 0 010 1.414L9.414 10l3.293 3.293a1 1 0 01-1.414 1.414l-4-4a1 1 0 010-1.414l4-4a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
+                </button>
+                <button id="next-page" class="p-2 rounded-full bg-gray-200 hover:bg-gray-300 transition duration-200">
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd"></path></svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Custom Message Box -->
+        <div id="custom-message" class="message-box hidden bg-black text-white px-6 py-4 rounded-lg shadow-lg opacity-0 transition-opacity duration-300 ease-out">
+            <span id="message-text"></span>
+        </div>
+    </div>
+    
+    <script>
+        // Global variables for data management
+        let originalData = [];
+        let currentData = [];
+        let filteredData = [];
+        let headers = [];
+        let sortColumn = null;
+        let sortDirection = 'asc';
+        let currentPage = 1;
+        const rowsPerPage = 20;
+
+        // Get DOM elements
+        const fileInput = document.getElementById('csv-upload');
+        const searchInput = document.getElementById('search-input');
+        const downloadBtn = document.getElementById('download-csv');
+        const resetBtn = document.getElementById('reset-edits');
+        const tableBody = document.getElementById('table-body');
+        const tableHeader = document.querySelector('thead tr');
+        const loadingSpinner = document.getElementById('loading-spinner');
+        const dataView = document.getElementById('data-view');
+        const initialMessage = document.getElementById('initial-message');
+        const generateDataBtn = document.getElementById('generate-data');
+        const rowCountDisplay = document.getElementById('row-count');
+        const currentPageDisplay = document.getElementById('current-page-display');
+        const totalPagesDisplay = document.getElementById('total-pages-display');
+        const prevPageBtn = document.getElementById('prev-page');
+        const nextPageBtn = document.getElementById('next-page');
+        const statusBar = document.getElementById('status-bar');
+        const messageBox = document.getElementById('custom-message');
+        const messageText = document.getElementById('message-text');
+
+        // Helper to show a temporary message
+        function showMessage(text) {
+            messageText.textContent = text;
+            messageBox.classList.remove('hidden', 'opacity-0');
+            messageBox.classList.add('opacity-100');
+            setTimeout(() => {
+                messageBox.classList.remove('opacity-100');
+                messageBox.classList.add('opacity-0');
+                setTimeout(() => {
+                    messageBox.classList.add('hidden');
+                }, 300);
+            }, 2000);
+        }
+
+        // CSV Parser - Simple implementation
+        function parseCSV(csvText) {
+            const lines = csvText.split(/\r?\n/).filter(line => line.trim() !== '');
+            if (lines.length === 0) return { headers: [], data: [] };
+
+            const headers = lines[0].split(',').map(h => h.trim());
+            const data = lines.slice(1).map(line => {
+                const values = line.split(',');
+                const row = {};
+                headers.forEach((header, i) => {
+                    row[header] = values[i] ? values[i].trim() : '';
+                });
+                // Add a unique ID for highlighting
+                row._id = Math.random().toString(36).substring(2, 9);
+                return row;
+            });
+            return { headers, data };
+        }
+
+        // Fake Data Generation
+        function generateFakeData() {
+            const numRows = 10000;
+            const titles = ["The Alchemist", "Pride and Prejudice", "To Kill a Mockingbird", "1984", "The Great Gatsby", "Moby Dick", "War and Peace", "Hamlet", "Don Quixote", "The Odyssey"];
+            const authors = ["Paulo Coelho", "Jane Austen", "Harper Lee", "George Orwell", "F. Scott Fitzgerald", "Herman Melville", "Leo Tolstoy", "William Shakespeare", "Miguel de Cervantes", "Homer"];
+            const genres = ["Fiction", "Classic", "Dystopian", "Adventure", "Romance", "Epic"];
+            const data = [];
+            headers = ["Title", "Author", "Genre", "PublishedYear", "ISBN"];
+
+            for (let i = 0; i < numRows; i++) {
+                const row = {};
+                row.Title = titles[Math.floor(Math.random() * titles.length)] + ' ' + (i + 1);
+                row.Author = authors[Math.floor(Math.random() * authors.length)];
+                row.Genre = genres[Math.floor(Math.random() * genres.length)];
+                row.PublishedYear = 1800 + Math.floor(Math.random() * 220);
+                row.ISBN = `978-0-${Math.floor(Math.random() * 999999999)}-${Math.floor(Math.random() * 10)}`;
+                row._id = Math.random().toString(36).substring(2, 9);
+                data.push(row);
+            }
+            return data;
+        }
+
+        // Render Table Headers
+        function renderHeader() {
+            tableHeader.innerHTML = '';
+            headers.forEach(header => {
+                const th = document.createElement('th');
+                th.className = 'px-4 py-3 font-semibold text-gray-900 border-b border-gray-200 cursor-pointer hover:bg-gray-100 transition duration-200';
+                th.textContent = header;
+                th.setAttribute('data-column', header);
+                tableHeader.appendChild(th);
+            });
+        }
+
+        // Render Table Rows (with pagination)
+        function renderTable(data) {
+            tableBody.innerHTML = '';
+            const startIndex = (currentPage - 1) * rowsPerPage;
+            const endIndex = startIndex + rowsPerPage;
+            const pageData = data.slice(startIndex, endIndex);
+
+            pageData.forEach(row => {
+                const tr = document.createElement('tr');
+                tr.className = 'bg-white border-b hover:bg-gray-50 transition duration-150';
+                tr.setAttribute('data-row-id', row._id);
+                
+                let isRowModified = false;
+                headers.forEach(header => {
+                    const td = document.createElement('td');
+                    td.textContent = row[header];
+                    td.className = 'py-2 px-4 border-r';
+                    td.setAttribute('contenteditable', 'true');
+                    td.setAttribute('data-column', header);
+
+                    // Check if cell is modified
+                    const originalRow = originalData.find(d => d._id === row._id);
+                    if (originalRow && originalRow[header] !== row[header]) {
+                        td.classList.add('highlight-modified-cell');
+                        isRowModified = true;
+                    }
+
+                    tr.appendChild(td);
+                });
+
+                if (isRowModified) {
+                    tr.classList.add('highlight-modified');
+                }
+                
+                tableBody.appendChild(tr);
+            });
+
+            // Update status bar
+            rowCountDisplay.textContent = `${data.length} records`;
+            currentPageDisplay.textContent = currentPage;
+            totalPagesDisplay.textContent = Math.ceil(data.length / rowsPerPage);
+            
+            // Show/hide UI elements
+            loadingSpinner.classList.add('hidden');
+            dataView.classList.remove('hidden');
+            initialMessage.classList.add('hidden');
+            statusBar.classList.remove('hidden');
+        }
+
+        // Initial Data Load Function
+        function loadData(data) {
+            originalData = JSON.parse(JSON.stringify(data)); // Deep copy
+            currentData = JSON.parse(JSON.stringify(data));
+            filteredData = currentData;
+            currentPage = 1;
+            renderTable(filteredData);
+            searchInput.value = ''; // Clear search input on new load
+        }
+
+        // Event Listeners
+        fileInput.addEventListener('change', (e) => {
+            const file = e.target.files[0];
+            if (!file) return;
+
+            loadingSpinner.classList.remove('hidden');
+            initialMessage.classList.add('hidden');
+            dataView.classList.add('hidden');
+
+            const reader = new FileReader();
+            reader.onload = function(event) {
+                const { headers: parsedHeaders, data: parsedData } = parseCSV(event.target.result);
+                if (parsedData.length === 0) {
+                    showMessage('The uploaded CSV file is empty or invalid.');
+                    initialMessage.classList.remove('hidden');
+                    dataView.classList.add('hidden');
+                    loadingSpinner.classList.add('hidden');
+                    return;
+                }
+                headers = parsedHeaders;
+                renderHeader();
+                loadData(parsedData);
+                showMessage('CSV file loaded successfully!');
+            };
+            reader.readAsText(file);
+        });
+
+        generateDataBtn.addEventListener('click', () => {
+            loadingSpinner.classList.remove('hidden');
+            initialMessage.classList.add('hidden');
+            dataView.classList.add('hidden');
+            
+            // Simulate loading delay for a better user experience
+            setTimeout(() => {
+                const fakeData = generateFakeData();
+                renderHeader();
+                loadData(fakeData);
+                showMessage('10,000 sample records generated!');
+            }, 500);
+        });
+        
+        // Handle Cell Edits
+        tableBody.addEventListener('input', (e) => {
+            const cell = e.target;
+            const row = cell.closest('tr');
+            if (!row) return;
+
+            const rowIndex = Array.from(tableBody.children).indexOf(row) + (currentPage - 1) * rowsPerPage;
+            const rowId = row.getAttribute('data-row-id');
+            const column = cell.getAttribute('data-column');
+
+            // Find the original and current data objects
+            const originalRow = originalData.find(d => d._id === rowId);
+            const currentRow = currentData.find(d => d._id === rowId);
+
+            if (currentRow) {
+                currentRow[column] = cell.textContent;
+                
+                // Highlight logic
+                if (originalRow[column] !== currentRow[column]) {
+                    cell.classList.add('highlight-modified-cell');
+                    row.classList.add('highlight-modified');
+                } else {
+                    cell.classList.remove('highlight-modified-cell');
+                    // Check if the whole row is no longer modified
+                    const isRowStillModified = headers.some(header => originalRow[header] !== currentRow[header]);
+                    if (!isRowStillModified) {
+                        row.classList.remove('highlight-modified');
+                    }
+                }
+                
+                // Update filtered data and re-render current page to keep state consistent
+                filteredData = currentData.filter(row => JSON.stringify(row).toLowerCase().includes(searchInput.value.toLowerCase()));
+                renderTable(filteredData);
+            }
+        });
+
+        // Filter functionality
+        searchInput.addEventListener('input', (e) => {
+            const searchTerm = e.target.value.toLowerCase();
+            filteredData = currentData.filter(row => {
+                return headers.some(header => String(row[header]).toLowerCase().includes(searchTerm));
+            });
+            currentPage = 1;
+            renderTable(filteredData);
+        });
+
+        // Column Sorting
+        tableHeader.addEventListener('click', (e) => {
+            const columnHeader = e.target.closest('th');
+            if (!columnHeader) return;
+
+            const column = columnHeader.getAttribute('data-column');
+            if (sortColumn === column) {
+                sortDirection = sortDirection === 'asc' ? 'desc' : 'asc';
+            } else {
+                sortColumn = column;
+                sortDirection = 'asc';
+            }
+            
+            const isNumber = ['PublishedYear', 'ISBN'].includes(column); // Treat ISBN as text
+            
+            filteredData.sort((a, b) => {
+                let valA = a[column];
+                let valB = b[column];
+
+                if (isNumber) {
+                    valA = Number(valA);
+                    valB = Number(valB);
+                    if (isNaN(valA)) valA = -Infinity; // Handle non-numeric values
+                    if (isNaN(valB)) valB = -Infinity;
+                } else {
+                    valA = String(valA).toLowerCase();
+                    valB = String(valB).toLowerCase();
+                }
+
+                if (valA < valB) {
+                    return sortDirection === 'asc' ? -1 : 1;
+                }
+                if (valA > valB) {
+                    return sortDirection === 'asc' ? 1 : -1;
+                }
+                return 0;
+            });
+            
+            currentPage = 1; // Reset to first page after sorting
+            renderTable(filteredData);
+        });
+
+        // Pagination
+        prevPageBtn.addEventListener('click', () => {
+            if (currentPage > 1) {
+                currentPage--;
+                renderTable(filteredData);
+            }
+        });
+
+        nextPageBtn.addEventListener('click', () => {
+            if (currentPage < Math.ceil(filteredData.length / rowsPerPage)) {
+                currentPage++;
+                renderTable(filteredData);
+            }
+        });
+
+        // Download CSV
+        downloadBtn.addEventListener('click', () => {
+            if (currentData.length === 0) {
+                showMessage('No data to download.');
+                return;
+            }
+
+            const headerRow = headers.map(h => `"${h}"`).join(',');
+            const bodyRows = currentData.map(row => {
+                return headers.map(header => {
+                    let value = String(row[header]).replace(/"/g, '""'); // Escape double quotes
+                    if (value.includes(',') || value.includes('\n') || value.includes('"')) {
+                        value = `"${value}"`;
+                    }
+                    return value;
+                }).join(',');
+            }).join('\n');
+
+            const csvContent = headerRow + '\n' + bodyRows;
+            const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+            const link = document.createElement('a');
+            link.href = URL.createObjectURL(blob);
+            link.download = 'edited_book_data.csv';
+            link.click();
+            showMessage('CSV file downloaded!');
+        });
+
+        // Reset All Edits
+        resetBtn.addEventListener('click', () => {
+            if (originalData.length === 0) {
+                showMessage('No original data to reset to.');
+                return;
+            }
+            // Deep copy the original data back
+            currentData = JSON.parse(JSON.stringify(originalData));
+            // Re-apply the current filter if any
+            const searchTerm = searchInput.value.toLowerCase();
+            filteredData = currentData.filter(row => {
+                return headers.some(header => String(row[header]).toLowerCase().includes(searchTerm));
+            });
+            currentPage = 1;
+            renderTable(filteredData);
+            showMessage('All edits have been reset!');
+        });
+        
+    </script>
+</body>
+</html>
+
